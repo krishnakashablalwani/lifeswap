@@ -1,0 +1,17 @@
+{
+  "/_global-error/page": "/_global-error",
+  "/_not-found/page": "/_not-found",
+  "/analysis/page": "/analysis",
+  "/community/page": "/community",
+  "/favicon.ico/route": "/favicon.ico",
+  "/login/page": "/login",
+  "/page": "/",
+  "/persona/page": "/persona",
+  "/play/page": "/play",
+  "/profile/page": "/profile",
+  "/reel/page": "/reel",
+  "/register/page": "/register",
+  "/simulation/page": "/simulation",
+  "/simulations/page": "/simulations",
+  "/what-if/page": "/what-if"
+}
